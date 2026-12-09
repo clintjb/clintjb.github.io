@@ -255,9 +255,8 @@
           <div class="content__group" data-index="1">
             <div class="content__title">Saying No To Cloud #3</div>
             <div class="content__description">
-              When everyone else was rushing into GCP GenAir Pods, we sat down with the architects and asked one simple question: "<i>why should we manage a third cloud when 95% of our data already sits in Skywise?</i>"<br><br>
-              Turns out, we didn't have to - we stayed on AWS / Skywise. I'd love to call it a stroke of genius, but honestly we got lucky and simply managed to dodge a bullet with this one.<br><br>
-              What I'm proud of is how the team works - quick to explore, try the latest and greatest, form educated opinions and then ground them in reality. Here's to staying passionately dispassionate about our technical darlings. Deciding what <i>not</i> to build is half the job.<br>
+              When everyone else was rushing into GCP GenAir Pods, we sat down with the architects and asked one simple question: "<i>why should we manage a third cloud when 95% of our data already sits in Skywise?</i>"<br><br> Turns out, we didn't have to - staying on AWS / Skywise while still having capabiltiies was definitly an option.<br><br>
+			  I'd love to call it a stroke of genius, but honestly we got lucky and simply dodged a bullet here. What I am proud of though here is why we dodged that bullet to begin with, how you guys work - quick to explore the latest and greatest, form educated opinions then ground them in reality. Here's to staying passionately dispassionate about our technical darlings. Deciding what <i>not</i> to build is half the job.<br>
               <span style="font-size:0.8em"><code>#lessismore #discipline #moregoodluckthangoodmanagement</code></span>
             </div>
           </div>
@@ -278,15 +277,9 @@
           <div class="content__group" data-index="3">
             <div class="content__title">Quiet Resilience</div>
             <div class="content__description">
-              Let's start with the fires:<br><br>
-              • A MADAME recovery dumped 280 million+ rows into ZSTXL<br>
-              • Walter spent months stumbling<br>
-			  • A 3 day AP1 to PHC catchup in May<br>
-              • Airflow spawned zombies yet again (<i>the zombie master knows who they are</i>)<br>
-              • A 3.3TB disk spike on BWQ in two days<br><br>
-              ...and nobody noticed - at any other point in our history, any one of these alone would've been a meltdown. Instead we absorbed them quietly (<i>and even built safety nets and recovery automatons along the way</i>). These are the highlights worth celebrating, so well done to all you quiet achievers 🌮<br><br>
-              It wasn't all fire fighting though - Our pipelines had a pretty massive year - we switched Skywise from "<i>pull</i>" to "<i>push</i>", so BW now sends a trigger the moment a process chain finishes - it means refreshes are up to 50% faster and Finance's month end data lands at 3am instead of 9am. We replaced brittle OpenHub flows, migrated 150+ tables, and turned a painful, error prone 3 hour manual job into a 30 second stored procedure.<br><br>
-              To top it all off, a 52 hour RPR RISE migration - every BW instance shut down and every flow repointed. Thanks to the endless dry runs (<i>and a calm crew on that weekend shift</i>), Monday morning arrived and the business didn't notice a thing. No Sleepless September, just a nice, boring year.<br>
+              Remember sleepless September in 2024? This year a MADAME recovery dumped 280 million+ rows into ZSTXL, Walter spent months stumbling, May brought a 3 day AP1 to PHC catchup, Airflow spawned zombies yet again (<i>the zombie master knows who they are</i>) and BWQ gained 3.3TB in two days. Any one of those would've been a meltdown in 24. This time, nobody even noticed - even building some safety nets and recovery automatons along the way.<br><br>
+              Underneath the fires, the pipelines had a massive year too. We enabled Skywise from "<i>pull</i>" to "<i>push</i>" so BW now sends a trigger the moment a process chain finishes - refreshes are up to 50% faster and Finance's month end data lands at 3am instead of 9am. We replaced the brittle OpenHub flows and turned a painful, error prone 3 hour manual job into a 30 second stored procedure.<br><br>
+              Then came the big one... 52 hours, every BW instance shut down, every flow repointed for the RPR RISE migration. Thanks to endless dry runs and a calm crew on that weekend shift, Monday morning arrived and the business didn't notice a thing. No Sleepless September, just a nice, boring year - and boring has never been so hard earned, well done to all you quiet achievers! 🌮<br>
               <span style="font-size:0.8em"><code>#unsungheroes #dryrunspayoff #bwgoesbrrrrrrrr</code></span>
             </div>
           </div>
@@ -313,8 +306,8 @@
           <div class="content__group" data-index="6">
             <div class="content__title">Datadéx v2 &amp; The 9k Mark</div>
             <div class="content__description">
-              In 2023 we proudly announced we had 7,000 glossary terms in draft. Metadata and governance have always been one of our superpowers, and this year the obsession hit a new level. We hosted the OMD / Datadéx v2 soft launch, built a custom Skywise connector for lineage and markings, crossed 9,000 validated glossary terms (<i>97% dictionary coverage!</i>) and watched monthly views jump into the hundreds of thousands.<br><br>
-              Turns out people actually use and contribute to documentation when it doesn't suck.<br>
+              In 2023 we proudly announced 7,000 glossary terms in draft - metadata and governance has always been one of our superpowers (<i>and, let's be honest, borderline a bit of an obsession</i>) this year it hit a new level. We hosted the OMD / Datadéx v2 soft launch, built a custom Skywise connector for lineage and markings, crossed 9,000 validated glossary terms (<i>97% dictionary coverage!</i>) and watched monthly views jump into the hundreds of thousands.<br><br>
+              Back then we were the ones writing the terms - now you've got the whole community reading and adding to them - turns out people contribute to documentation when it doesn't suck.<br>
               <span style="font-size:0.8em"><code>#metadataissexy #thatswhatshesaid #ocdwithgovernance</code></span>
             </div>
           </div>
@@ -331,8 +324,8 @@
           <div class="content__group" data-index="8">
             <div class="content__title">SAP Pushback Arrives</div>
             <div class="content__description">
-              Back in 2023 we put "<i>SAP Pushback</i>" on the by the numbers bit as a "<i>glimpse of the future</i>". This year that glimpse become a full blown spectacle as we went live in production for supply management on the red channel.<br><br>
-              It saved 2.5 FTEs and replaced a (<i>broken</i>) UiPath bot with a proper end to end flow - Skywise through Airflow and BTP into RPR, then back around to write the error logs into Skywise for the business teams to watch and own. We have to be honest, today it automates crappy processes in a single system - tomorrow though, with multiple systems and entities, it will become a drivetrain for processes across the complete material services. From the BiFrost days to here, the automation side of ASDY has come a very long way!<br>
+              Back in 2023 we slipped "<i>SAP Pushback</i>" into the by the numbers as a "<i>glimpse of the future</i>". This year that glimpse became a full blown spectacle, as we went live in production for supply management on the red channel. It saved 2.5 FTEs and replaced a (<i>broken</i>) UiPath bot with a proper end to end flow - Skywise through Airflow and BTP into RPR, then back around to write the error logs into Skywise for the business teams to watch and own.<br><br>
+              Let's be honest, today it automates crappy processes in a single system. Tomorrow, with multiple systems and entities, it becomes a drivetrain for processes across the complete material services - from the BiFrost days to here, the automation side of ASDY has come a very long way! (<i>FYI nobody missed the UiPath bot</i> 🪦)<br>
               <span style="font-size:0.8em"><code>#bifrostevolved #businesshasataste #deathtouipath</code></span>
             </div>
           </div>
@@ -340,12 +333,8 @@
           <div class="content__group" data-index="9">
             <div class="content__title">Frontline &amp; Edge Apps</div>
             <div class="content__description">
-              No glossy presentations, bingo or slideware... just some focus on real tools to put into real hands:<br><br>
-              • The account director talking point generator shipped to Singapore (<i>our first registered GenAI app in Skywise!</i>)<br>
-              • Beijing inbound tracking graduated out of MVP<br>
-              • The tablet / mobile warehouse OCR scanner got deployed in the appstore and tested on red and blue phones<br>
-              • The Singapore repair workshop app took painfully slow multi step 30MB PDFs down to a smooth 2MB, ready for email<br><br>
-			  These are some of my favorutie topics and think were going to see more of these kinds of things moving forward. Theyre a great way to test what brings value early without the heavy overhead of a completly industrisatlised solution...
+              No glossy presentations, bingo or slideware - just real tools in real hands. The account director talking point generator shipped to Singapore (<i>our first registered GenAI app in Skywise!</i>), Beijing inbound tracking graduated out of MVP, the tablet / mobile warehouse OCR scanner landed in the appstore and got tested on red and blue phones, and the Singapore repair workshop app took painfully slow multi step 30MB PDFs down to a smooth 2MB, ready for email.<br><br>
+              These are really some of my absolute favorite topics and I think we're going to see a lot more of them. They're a great way to find out what brings value early, without the heavy overhead of a completely industrialised solution - there's undoubtedly no better feedback than someone on the shop floor actually using it.<br>
               <span style="font-size:0.8em"><code>#notjustslides #30mbto2mb #shopfloor</code></span>
             </div>
           </div>
@@ -363,7 +352,7 @@
             <div class="content__title">Watching The Meter</div>
             <div class="content__description">
               This year, we also threw our Skywise compute costs out in the open for all to see. It paid off fast - we caught a single ontology burning $2,000 in 10 days, learned that managed services in AWS are expensive (<i>RDS ain't cheap!</i>) and got costs onto most of the community's radar. We even started tracking our monthly carbon footprint (<i>about one London to Munich return flight, if you're curious</i>).<br><br>
-              It isn't about not spending money, it's about getting value for it. Turns out its not much different to anything else, the first step to saving is simply looking at the cost.<br>
+              It isn't about not spending money, it's about getting value for it. Turns out its not much different to anything else in life, the first step to saving is simply looking at the cost.<br>
               <span style="font-size:0.8em"><code>#finops #captainobvious #wholeftthelightson</code></span>
             </div>
           </div>
@@ -371,8 +360,8 @@
           <div class="content__group" data-index="12">
             <div class="content__title">Swings, Roundabouts &amp; Scores</div>
             <div class="content__description">
-              Finding the right balance of doing vs owning between us and the community is always a tricky one. We retired the buddy system last year, this year we tightened governance, practiced some tough love on a few topics and braced for pushback. Instead, the annual survey came back with surprisingly high scores and a real understanding from our customers.<br><br>
-              We can't get too comfortable though - it's a constant back and forth, so next year we'll watch our "friction score" closely and get a little more shoulder to shoulder with the teams using what we build (<i>especially as we shift towards the more technical Gumdrop architecture</i>). Lets definitly protect the future, but also let the teams use our products pragmatically as possible - this year again, we've found that balance pretty damn well.<br>
+              Finding the right balance of doing vs owning between us and the community is always a tricky one. We retired the buddy system last year, this year we tightened governance, practiced some tough love on a few topics and braced ourselves for some pushback. Instead, the annual survey came back with surprisingly high scores and a real understanding from our customers.<br><br>
+              As always, we can't get too comfortable though - it's a constant back and forth, so next year we'll watch our "<i>friction score</i>" closely and get a little more shoulder to shoulder with the teams using what we build (<i>especially as we shift towards the more technical Gumdrop architecture</i>). Lets definitly ensure we protect the future, but also lets let the teams use our products as pragmatically as possible - this year again, we've found that balance pretty damn well.<br>
               <span style="font-size:0.8em"><code>#shoulder2shoulder #frictionscore #tightrope</code></span>
             </div>
           </div>
@@ -380,7 +369,7 @@
           <div class="content__group" data-index="13">
             <div class="content__title">Stubbornness Pays</div>
             <div class="content__description">
-              Sometimes our biggest wins aren't code, they're stubbornness. At the start of the year we helped Finance reset the IFRP relationship, and a change that had been stuck for over 18 months shipped in about 30 days. When China inbound tracking hit a wall, the team pushed AfterShip for six weeks until they changed their product's inactivity window from 45 to 90 days. And we kept turning up at product owners' desks in India and Toulouse until they agreed to let us "<i>test</i>" our latest idea on their systems.<br><br>
+              Sometimes our biggest wins aren't just via code, this year stubbornness had a role to play. At the start of the year we helped Finance reset the IFRP relationship, and a change that had been stuck for over 18 months shipped in about 30 days. When China inbound tracking hit a wall, the team brutally hounded AfterShip for six weeks until they changed their product's inactivity window from 45 to 90 days. And we kept turning up at product owners desks in India and Toulouse until they agreed to let us "<i>test</i>" our latest ideas on their systems.<br><br>
               Never underestimate a team that's convinced they're right and won't stop emailing.<br>
               <span style="font-size:0.8em"><code>#stubbornnesspays #vendorwrangling #bccwaitinglist</code></span>
             </div>
@@ -430,7 +419,8 @@
             <div class="content__title">What's Next (2027)</div>
             <div class="content__description">
               If 2026 was about exploration, POCs and drawing the blueprint, 2027 is where we're going to be picking up the tools.<br><br>
-              The AI CoE goes live in January and the Data Service Layer (<i>aka Gumdrop</i>) HLDD lands in Q1. Datadéx v2 and the Datamesh CI/CD stack roll out, Saturn gets pushed to some real limits, SageMaker enters the scene (<i>unleash the GPUs!</i>), and our whole approach to BWN (<i>and SAP data at large</i>) gets rebooted. We'll push for genuine innovation in the regions as our test labs and VAS / Unical come onboard. Less theory and planning, a lot more shipping - no code words or secret projects for next year, itll be all about putting the plumbing to work.<br>
+              The AI CoE goes live in January and the Data Service Layer (<i>aka Gumdrop</i>) HLDD lands in Q1. Datadéx v2 and the Datamesh CI/CD stack roll out, Saturn gets pushed to some real limits, SageMaker enters the scene (<i>unleash the GPUs!</i>), and our whole approach to BWN (<i>and SAP data at large</i>) gets rebooted. We'll push for genuine innovation in the regions as our test labs and VAS / Unical come onboard.<br><br>
+              Less theory and planning, a lot more shipping. No code words or secret projects next year - it's all about putting the plumbing to work.<br>
               <span style="font-size:0.8em"><code>#implementationmode #2027 #lessslidesmorecode</code></span>
             </div>
           </div>
@@ -438,9 +428,9 @@
           <div class="content__group" data-index="18">
             <div class="content__title">Some Final Thoughts</div>
             <div class="content__description">
-              For those of us a little older, it's not often in a career you get to build something from scratch. It's even rarer to get a second shot at rebuilding it, armed with every hard lesson and brainfart from the first time. Add a €15 billion growth trajectory and a multi entity transformation and Datamesh v2 means we're all lucky enough to see one of those rare opportunities through to full run mode.<br><br>
-              Over the next three years we'll face enormous challenges, learnings and opportunities to build something truly "<i>benchmark</i>" (<i>in every sence of the word</i>) None of us will be the same people by the end of it and I honestly couldn't think of a better group to take this on with - so thank you for the grit, the honesty, the demos, the exploration and the laughs that got us to this new starting line.<br><br>
-              As we close out the year, please take a moment (<i>as always with your preferred poison, mine was a quiet whisky</i>) to reflect on how far we've come, how far you've come and how far our ambitions have come. Have a brilliant break. Here's to a phenomenal 2026 and to building 2027!<br><br>
+              For those of us a little older, it's not often in a career you get to build something from scratch. It's even rarer to get a second shot at rebuilding it, armed with every hard lesson and brainfart from the first time round. Add a €15 billion growth trajectory and a multi entity transformation and Datamesh v2 means we're all lucky enough to see one of those rare opportunities (<i>again</i>) through to full run mode.<br><br>
+              Over the next three years we'll face enormous challenges, learnings and opportunities to build something truly "<i>benchmark</i>" (<i>in every sence of the word</i>) None of us will be the same people by the end of that journey, and I honestly couldn't think of a better group to take this challenge on with - so thank you for the grit, the honesty, the demos, the exploration and the laughs that got us to this new starting line.<br><br>
+              As we close out the year, please take a moment (<i>as always with your preferred poison, mine was a nice whisky</i>) to reflect on how far we've come, how far you've come and how far our ambitions have come. Have a brilliant break. Here's to a phenomenal 2026 and to building 2027!<br><br>
               <img src="./img/signature.png" alt="Clint Bird" style="max-width:200px" />
             </div>
           </div>
