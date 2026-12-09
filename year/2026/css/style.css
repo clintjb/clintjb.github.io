@@ -416,26 +416,6 @@ a {
     margin-top: 12vh;
   }
 
-  /* Text sits over the image here, so back it with the page colour.
-     Same colour as the body, so it is invisible wherever there is no image. */
-  .content__back,
-  .content__group > *:not(img) {
-    background-color: var(--color-bg);
-  }
-
-  .content__back {
-    padding: 0.25rem 0.5rem;
-    margin-left: -0.5rem;
-  }
-
-  .content__title,
-  .content__description {
-    padding: 0.5rem;
-    margin-left: -0.5rem;
-    margin-right: -0.5rem;
-    width: calc(100% + 1rem);
-  }
-
   .content__description {
     max-width: none;
   }
