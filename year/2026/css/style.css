@@ -191,7 +191,7 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12vh;
+  gap: 7vh;
   width: 100%;
   padding-top: 14vh;
 }
@@ -279,10 +279,13 @@ a {
 
 .gallery__slide figcaption {
   display: block;
-  margin-top: 0.5rem;
+  margin-top: 0.75rem;
   width: var(--img-w, 200px);
-  min-width: 9rem;
-  color: var(--color-desc);
+  min-width: 10rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #1f1f1f;
 }
 
 .gallery__img-wrapper {

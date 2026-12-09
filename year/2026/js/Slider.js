@@ -41,7 +41,7 @@ export default class Slider {
   /** Give each slide its own travel speed for a sense of depth */
   createParallax() {
     // Speed multipliers: > 1 faster, < 1 slower
-    const speeds = [1.3, 0.8, 1.15, 0.7, 1.25, 0.85];
+    const speeds = [1.15, 0.9, 1.1, 0.85, 1.12, 0.92];
 
     this.parallax = gsap.utils.toArray(".gallery__slide").map((slide, i) => ({
       el: slide,
