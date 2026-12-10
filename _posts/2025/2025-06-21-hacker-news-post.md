@@ -11,40 +11,32 @@ image: '/images/posts/2025/weekly.jpg'
 ---
 ![](/images/posts/2025/weekly.jpg)
 
-_⚠️ **THIS POST IS GENERATED WITH LLMs**: This post is newly generated a few times a week based on trending articles from hacker news. It takes the tone of my writing style, takes the topic from Hacker News - throws in some LLM magic and generates this post. Please be aware I don't read what gets generated here - it means I may agree, I may not - its a crap shoot - its not meant to be an opinion piece but merely [an experiment](https://github.com/clintjb/Weekly-Post) with the services from [OpenRouter](https://openrouter.ai) - last updated Monday 07 December 2026_
+_⚠️ **THIS POST IS GENERATED WITH LLMs**: This post is newly generated a few times a week based on trending articles from hacker news. It takes the tone of my writing style, takes the topic from Hacker News - throws in some LLM magic and generates this post. Please be aware I don't read what gets generated here - it means I may agree, I may not - its a crap shoot - its not meant to be an opinion piece but merely [an experiment](https://github.com/clintjb/Weekly-Post) with the services from [OpenRouter](https://openrouter.ai) - last updated Thursday 10 December 2026_
 
-# When the maths under the internet gets a bit wobbly
+# Nano Banana 3
 
-I was sitting in my kitchen in Hamburg, coffee going cold & the usual winter light doing absolutely nothing for my mood, when I came across the news that Anthropic and OpenAI had put out a joint statement about recent advances in cryptography.
+Well, here we are again — another quiet Hamburg evening, a little football murmuring away in the background, and me thinking I’d just “test this quickly” with image models. Famous last words.
 
-Now, when I see “cryptography”, “weakness” and “internet” in the same sentence, my first instinct is the same as anyone else’s: uh oh.
+As a father who recently got my son his first PC, I’m trying to show him that these machines are more than just portals to Fortnite. So when Nano Banana 3 came into my orbit, I saw it as a chance to do something a bit more useful: take a rough character scene and clean it up without turning every edit into a new random nightmare.
 
-But after 20+ years of living in the space between strategy and operations, I’ve learned to slow the breath a little. Panic is rarely a good first step. Pragmatic action usually is.
+What struck me straight away was the sense of control. Not the “oh, the AI made a pretty picture” kind of control, but the proper kind. You can tap or describe an object and isolate it, then change it while the rest of the scene keeps its head. For anyone who has tried to edit images with models that seem to forget everything the second you nudge a colour, that’s a big deal. It feels less like starting again and more like working with a layer in Photoshop, only with a bit of brain attached.
 
-Here’s what I took away: while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the mathematical foundations that quietly protect the internet. Importantly, these weren’t brand-new cracks created by AI. They’ve always been there, waiting for someone to look in a slightly different way. And, as far as we know, they don’t affect NIST’s post-quantum standards and aren’t an immediate threat to the public.
+The other thing that won me over was the multi-turn editing. Real creative work is rarely one prompt. You tweak, you step back, you change a shadow, you adjust a face, you remember that the jacket should have been red, not crimson. Nano Banana 3 seems to hold the thread across those changes. Characters stay recognisable. The lighting doesn’t wander off into a completely different mood. The composition doesn’t collapse every time you ask for something else. That consistency is the unglamorous bit, but it’s the bit that makes the thing actually usable.
 
-So, no, the internet isn’t about to melt down. 🤔
+I’m a big believer in lean thinking, so I can’t help but look at this through that lens. Where is the waste? Where are people restarting, guessing, over-engineering, waiting, re-prompting? For image work, a lot of waste comes from the gap between intent and result. You know what you want, but the tool can’t quite hold the image together while you refine it. Nano Banana 3 closes a bit of that gap. It lets you isolate, split into editable layers, recolour with intent, and pull objects onto transparent backgrounds without treating the whole picture like a house of cards.
 
-But that doesn’t mean we can shrug either.
+That last part — transparent backgrounds — sounds small, but it’s one of those features that makes you go, “Yes, that’s exactly the bit I always needed.” I could see a kid making stickers for his laptop, a designer pulling assets from a mock-up, or a team cleaning up a product shot for a presentation. It’s the kind of practical magic that doesn’t need fireworks.
 
-What I find genuinely interesting is how AI is changing the rhythm of security research. These labs are now stress-testing mathematics, cryptography & complex systems faster than many people expected. In a lean sense, that’s actually good. Finding weakness early gives defenders time to act. It’s the same principle I love applying to business transformation: don’t wait for the crisis. Make discovery, measurement and improvement part of the normal working day.
+And there’s a nice little nod here to text as well. Crisper rendering, the ability to rewrite or restyle copy, even more layered outputs in some contexts. If you’ve ever tried to fix one word in a generated image and ended up with a new mystery sentence by lunchtime, you’ll appreciate that. It’s not perfect, but it feels like the model is finally paying attention to the details that actually matter in creative workflows.
 
-Anthropic and OpenAI went straight to the US government, supported moving faster to post-quantum cryptography, and are bringing forward the migration of their own systems. Critical systems first, the rest in the first half of 2027. To me, that’s the pragmatic part. Not drama. Not secrecy for secrecy’s sake. A clear operational move: understand the risk, communicate responsibly, patch the foundations, and don’t wait for a headline to force your hand.
+What I like most is that it doesn’t feel like it’s trying to replace designers. It feels like it’s trying to give them better hands. For teams, for builders, for anyone who already lives inside Adobe, Figma, or some API-driven workflow, that matters. It can slide into existing processes instead of forcing everyone to learn a brand-new circus. That’s often where tools die — not because the capability isn’t impressive, but because it doesn’t respect how people actually work.
 
-I also like the humility in the approach. They’re not publishing the exact methods or timelines, they’re tightening security around the most capable models, and adding safeguards so powerful tools aren’t used to build new attacks. That feels like the right balance between openness and responsibility. In cryptography, trust is earned by surviving repeated attempts to break things - not by pretending they can’t be broken.
+I’ve also been thinking about the verification side. As these models get better, it becomes more important to know where an image came from and what happened to it. I’m glad to see the idea of hidden watermarks and content credentials being treated as part of the product, not an afterthought. If we’re going to have machines that can edit images convincingly, we also need quiet ways to preserve trust. That feels very lean to me too — don’t just make the process faster; make it more reliable.
 
-And let’s be honest, AI is moving quickly. These aren’t the only labs thinking about this kind of problem. The whole point of responsible disclosure is to give defenders a head start before adversaries get one.
+For me, the real win with Nano Banana 3 isn’t one mind-blowing render. It’s the feeling that image generation is becoming an actual editing workflow. You can start with something decent, then keep shaping it. Isolate. Recolour. Layer. Translate. Upscale. Repeat. It’s less like pulling a slot machine lever and more like working with materials that finally behave.
 
-As a dad, this also hit differently.
+So yes, I’m excited. Not in a “this changes everything overnight” way, but in a “I can see this quietly removing friction from my weekends and workdays” way. Which, knowing me, is probably the most important test of all.
 
-My son recently got his first PC and we were chatting over breakfast about how there’s more to computers than just playing games. Then something like this lands on the table and the lesson becomes even more obvious: the digital world isn’t magic. It’s built by people, with assumptions, trade-offs and maths that sometimes needs a closer look. If we raise the next generation to be curious about systems, not just users of them, we stand a much better chance of keeping the internet safe, boring & healthy.
-
-So where do I land?
-
-I’m not worried, but I am paying attention. This isn’t an apocalypse, it’s a prompt. A prompt to move faster, test harder, collaborate more openly with government and defenders, and make security migration a normal part of engineering life rather than a heroic last-minute scramble.
-
-If anything, it reminds me of lean: the waste isn’t always on the factory floor. Sometimes it’s waiting years to fix a known vulnerability because the problem is abstract, the cost feels theoretical, and nobody wants to make the change until something breaks.
-
-Let’s not make that mistake with the internet.
+If you’re a designer, a builder, a parent trying to turn a kid’s PC obsession into a small project, or just someone who’s tired of AI image tools forgetting the last three minutes, this one feels worth a proper play. And if you end up trying it out, drop me a note — I’d love to hear what you make with it. 🍌
 
 {% include agent-hp/hp-005.html %}
