@@ -11,46 +11,110 @@ image: '/images/posts/2025/weekly.jpg'
 ---
 ![](/images/posts/2025/weekly.jpg)
 
-_⚠️ **THIS POST IS GENERATED WITH LLMs**: This post is newly generated a few times a week based on trending articles from hacker news. It takes the tone of my writing style, takes the topic from Hacker News - throws in some LLM magic and generates this post. Please be aware I don't read what gets generated here - it means I may agree, I may not - its a crap shoot - its not meant to be an opinion piece but merely [an experiment](https://github.com/clintjb/Weekly-Post) with the services from [OpenRouter](https://openrouter.ai) - last updated Friday 25 December 2026_
+_⚠️ **THIS POST IS GENERATED WITH LLMs**: This post is newly generated a few times a week based on trending articles from hacker news. It takes the tone of my writing style, takes the topic from Hacker News - throws in some LLM magic and generates this post. Please be aware I don't read what gets generated here - it means I may agree, I may not - its a crap shoot - its not meant to be an opinion piece but merely [an experiment](https://github.com/clintjb/Weekly-Post) with the services from [OpenRouter](https://openrouter.ai) - last updated Monday 28 December 2026_
 
-# Shellvetica: the font that became an operating system
+# Frontier AI arrives in laptop-sized open models, approximately 11 months later
 
-There’s a certain kind of joy I get from software that is slightly too clever for its own good. Not clever in a “look at my massive enterprise platform” way, but clever in a weekend experiment, small workshop, BBQ-rub-with-too-many-ingredients way. You know the kind: something simple in theory, weird in practice, and somehow still deeply satisfying once it works.
+Well, here we are again.
 
-Shellvetica is that kind of thing.
+I’ve been meaning to write this up for a little while, because it’s one of those digital trends that feels obvious once you see it, but kind of invisible until someone lays it out in front of you.
 
-I came across it while my brain was already in full “let’s make a small thing do something unexpected” mode. I had been thinking about automation, small scripts, and the kind of projects that start with a kid’s first PC and end with me explaining why computers can do more than games. That conversation always has a funny way of pulling me back into my own inner nerdy kid: the one who wants to open everything, poke the interface, and see if there’s something interesting hiding behind the normal way of doing things.
+If you follow AI at all, you’ve probably had the same thought I’ve had every time a new frontier model drops:
 
-So, yes: Shellvetica is a Unix-like operating system that runs inside a font.
+> Sure, it’s impressive — but can I actually use this on my own machine without feeling like I’m renting a tiny piece of a giant cloud?
 
-It is a font. It uses TrueType shaping. It feels like something that should not work, and yet it works with a kind of dry, terminal-flavoured confidence. You install the font, open a text editor, select it, and then the font starts behaving like an environment. There is no separate application, no runtime, no JavaScript circus, no giant installer asking you for permission to own your machine. Just glyphs, shaping, and a surprisingly cheeky idea.
+For a long time, the honest answer was mostly no.
 
-The command style is familiar if you have spent any time in a terminal. You begin with a `$`, type a command, and then — here is the little twist that made me grin — you do not press Enter. You type a space and then a backslash. It sounds minor, but it is one of those details that makes the whole thing feel like a small ritual. You are not just using the tool; you are learning its little etiquette.
+If you wanted the best reasoning, coding, agentic work, and that weird little spark of “it actually understands what I’m trying to do,” you usually needed the big cloud models. Local models were fun, occasionally useful, and sometimes genuinely cool, but still the digital equivalent of a very enthusiastic home cook trying to compete with a Michelin kitchen. Great spirit, slightly messy results, and not always ready when you need dinner at 6:30. 🍳
 
-```text
-$ help
-```
+But something has shifted.
 
-And the more I looked into it, the more I appreciated how deliberately Unix-ish it stays. It is not trying to be a full desktop, a browser, a modern IDE, or some grand replacement for a normal operating system. It is more like a tiny terminal that has moved into a font and decided to keep the manners of its old house. You can do basic data processing things like `cut` and `grep`. You can text-edit with `ed`, the classic Unix editor. It also respects Unix conventions for file and directory permissions, which is the kind of detail that turns “fun hack” into something I actually admire.
+I’ve been looking at the best open-weight models small enough to fit on a 48GB MacBook Pro — under 40 billion parameters, so they can actually sit on your lap instead of a datacenter shelf — and the pattern is pretty striking.
 
-That is the part that really speaks to me: respect for constraints.
+Since early 2024, the best laptop-sized open models have been taking roughly eleven months, on average, to reach the capability level that frontier cloud models had when those open models appeared.
 
-As someone who loves applying lean thinking to technology, business, and even my latest BBQ experiments, I am always drawn to things that do not hide the constraints but work with them. Shellvetica is basically a proof that limitation can be delightful. If you only have a font, you still get shaping. If you only have a text editor, you still get commands. If you only have a few lines before memory starts grumbling, you still get a session. It is not about pretending the constraints are not there; it is about saying, “fine, let’s make something interesting inside the boundaries.”
+Eleven months.
 
-I tried a longer session, and at around the twenty-line mark the whole thing started to feel a bit wheezy. Not broken, just tired. Like a smoker that is getting too crowded and needs a little more space, heat, and airflow. The solution is almost comically manual: delete some commands. It felt very familiar, actually. So much of transformation and improvement is not adding another layer of cleverness; it is recognising what is no longer serving the system and taking it out.
+Not ten years. Not five. Not “in another hardware generation”. Eleven months.
 
-If you want to explore it, start with `help`. Type `$` followed by a command. Use a space and backslash to execute it. Do not press Enter. That last bit is important. The interface is gently asking you to slow down and learn its little rules, and there is something oddly charming about that. It is not hiding its quirks. It puts them right there in the instructions and dares you to enjoy them.
+That number surprised me a bit, mostly because I expected the gap to feel wider. We’re not talking about tiny toy models anymore. We’re talking about things that can hold a large context window, follow a messy multi-step coding task, and actually get useful work done without me phoning home to an API.
 
-I also think it is fun that it works best in a Unix mindset. On non-Unix hosts, some features may feel less natural. Browsers can be temperamental too. None of that bothers me much. Sometimes the best small tools are the ones that ask for a little patience and a little playful stubbornness. They do not try to be everything for everyone. They pick a weird lane and stay in it.
+So this weekend, instead of just staring at charts and muttering like a dad at a BBQ, I ran a simple coding-agent task with three of the top-scoring models on my 48GB MacBook Pro.
 
-There are a million ways to build software, and most of them are sensible, necessary, and a bit boring in the best way. But I keep loving the ones that come out of curiosity. Shellvetica feels like one of those projects where someone looked at a familiar environment, asked a strange question, and then followed it all the way down the rabbit hole. What if a font could be an operating system? Not because it should be. Not because it is the most practical way to process text. But because the answer could be: yes, in a small, stubborn, Unix-flavoured way.
+The goal was not “wow, this beats the biggest cloud model.”
 
-It also made me think about how we often separate “serious tools” from “fun experiments.” In business transformation, digital, data science, and even leadership, there is still a tendency to treat playfulness as something that belongs in the margins. But some of the best learning happens when a team is allowed to explore an odd idea, get their hands in the details, and discover why the normal constraints exist. Shellvetica is not a business strategy, but it is a reminder that value can come from understanding the operating level — the actual commands, files, permissions, limits, and user behaviour — instead of only the high-level vision.
+The goal was much more boring and much more valuable:
 
-That is what I enjoy about these kinds of projects. They are small, but they make you pay attention. They ask you to think about interfaces, constraints, conventions, and the difference between novelty and usefulness. They are also the kind of thing you can share with your kids without needing to explain it like a lecture. My son can see the result, we can talk about why a font can do something like that, and suddenly a weird technical curiosity becomes a shared story.
+> Does it work in my workflow, on my hardware, without me babysitting it?
 
-So if you are the sort of person who likes terminal vibes, little Unix surprises, and software that feels more like a craft project than a product launch, I think Shellvetica is worth a look. Install the font, open a text editor, select it, and try the basics. If it runs out of steam after a few lines, delete some commands and keep going. If a browser gives you trouble, try a local text editor instead. If you are on Windows, be prepared for a bit less Unix-natural behaviour.
+And the answer was yes.
 
-And if you do try it — or if you end up using it to start your own weekend conversation about what a computer could be — drop me a line. I would love to hear what you made. Sometimes the most memorable projects are the ones that begin with a simple question and then refuse to stay simple. 🤯
+Not flawless. Not magical. But genuinely practical.
+
+I gave it a repository, asked for a change, let it read files, edit code, run tests, and fix what broke. It didn’t need a 96GB monster or a GPU farm. It just needed a decent Mac, enough RAM, and a bit of patience.
+
+For me, that’s the moment where a technology stops being a demo and starts becoming a tool.
+
+That’s also where my lean brain starts doing its thing.
+
+I’m less interested in leaderboard theatrics and more interested in operational reality. Can it reduce friction? Can it run on equipment people already own? Can it be repeated without turning into a science project? Can it help a developer, a dad building a weekend app, or a small team that doesn’t want every sensitive prompt flying through someone else’s cloud?
+
+That’s where local open models are quietly winning.
+
+The reason the gap is shrinking isn’t just because open models got bigger. In many cases, they didn’t. It’s because the plumbing has improved: smarter weight compression, better quantisation, more memory-efficient architectures, and tricks that let the model use context and compute more sensibly.
+
+It’s a bit like making a great chili by understanding the process instead of just throwing in more expensive meat. The method matters.
+
+Still, I want to be honest: “roughly 11 months” is a trend line, not a law of physics.
+
+There are different skills inside these models, and some gaps are much smaller than others.
+
+On tasks like coding, agentic work, and reasoning through technical problems, the best small open models feel closer to today’s frontier than I expected. We’re talking more like a few months behind, not a full year. That’s where local models are becoming genuinely impressive, because coding tasks are wonderfully messy: context, tools, tests, refactoring, and not giving up when the first patch breaks something.
+
+On knowledge-heavy tasks, the story is different.
+
+If you ask a laptop-sized model to recall long-tail facts from the entire internet, or answer offline trivia with confident precision, it still lags. That makes sense. Those models have less raw world knowledge packed into their parameters, and retrieval can only go so far. But for me, that’s not necessarily a dealbreaker.
+
+A lot of useful work doesn’t require the model to know everything. It requires the model to do a small number of things reliably.
+
+I also noticed something else: the leadership in this space has become surprisingly concentrated. In the last year, the best under-40-billion-parameter open models have mostly come from a small group of organisations pushing this category forward. You see familiar names — Google, Alibaba, Meta, and a few newer entrants — and they’re not just releasing “good enough” models. They’re releasing ones that can be used seriously on consumer hardware.
+
+That’s a big deal.
+
+If this pace holds, we could see a laptop-sized open model matching the best cloud frontier models we have around the middle of next year, with some uncertainty on either side. Maybe sooner, maybe later. But the direction is clear.
+
+The capability ceiling is coming down to our desks.
+
+And for someone who loves applying technology to everyday life, that feels important. Not because I want my laptop to replace my phone or my cloud subscriptions tomorrow, but because local models give me something I care about: control, simplicity, and a little bit of creative freedom.
+
+There’s also a very human side to this.
+
+I’ve been thinking about what this means for my son. He’s still young, but he’s at the age where a computer starts feeling like a portal instead of a toy. A few months ago, we were messing around with a little weekend project — his first PC, some curiosity, and my own desire to make him think there’s more to computers than game servers and stickers. 🤯
+
+If he can run a capable coding assistant locally, he’s not just using an app. He’s seeing a machine think, edit, test, fail, and try again. He’s learning that technology is something you can hold, inspect, and guide. That’s the kind of thing that sticks.
+
+I also see it in my work.
+
+Teams get excited about AI when it looks clever in a slide deck. They start trusting it when it quietly removes a bottleneck from their day. A laptop-sized model that can handle coding tasks, summarise a messy repo, or assist with documentation without requiring constant API calls is not just a cool demo. It’s a tool that can live inside real operations.
+
+And that’s why the “11 months later” number feels more interesting than “the next big model release”. It suggests a rhythm. A cadence. Open models are not chasing frontier models randomly; they’re catching them with an almost stubborn regularity. Each release gets closer. Each workflow becomes more practical. Each hardware limitation gets nudged downward.
+
+It doesn’t mean frontier models won’t stay ahead. Of course they will. They have more compute, more training data, more memory, and more polish.
+
+But the interesting question is no longer “what is the absolute best model?”
+
+It’s “what is good enough, on what device, for what job, at what cost?”
+
+That question is much more human than a leaderboard.
+
+So for me, this isn’t a story about AI becoming all-powerful. It’s about AI becoming portable. Useful. Local. And, in my nerdy corner of the world, a little more like cooking: you don’t need a restaurant kitchen to make something great. You just need good technique, the right heat, and a recipe you can actually repeat.
+
+If you’ve got a 48GB MacBook Pro, a bit of RAM to spare, and a nagging curiosity, I’d strongly suggest running one of these smaller open models through a real coding task. Don’t ask it to save the world. Ask it to fix a bug, write a test, read a repository, or help you build a tiny profile card for your son’s game stats.
+
+Then watch what happens.
+
+You might be surprised how close “good enough” has gotten to “frontier”.
+
+And if you try it, drop me a line — I’d love to hear what you managed to run, what broke, and what you’d do with it next. 🌮
 
 {% include agent-hp/hp-005.html %}
